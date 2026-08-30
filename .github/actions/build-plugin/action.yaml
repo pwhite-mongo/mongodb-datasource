@@ -25,11 +25,11 @@ inputs:
   go-version:
     description: 'Version of go'
     required: false
-    default: '1.21'
+    default: '1.26'
   node-version:
     description: 'Version of node'
     required: false
-    default: '20'
+    default: '24'
 
 runs:
   using: 'composite'
